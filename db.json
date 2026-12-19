@@ -1,0 +1,85 @@
+{
+  "users": [],
+  "vehicles": [
+    {
+      "id": "1",
+      "name": "Hyundai Creta",
+      "type": "Car",
+      "vehicleNumber": "GJ05AB1234",
+      "location": "Surat",
+      "seats": 5,
+      "fuel": "Petrol",
+      "pricePerDay": 1800,
+      "image": "https://images.unsplash.com/photo-1606152421802-db97b9c7a11b",
+      "status": "Available",
+      "approvalStatus": "Approved"
+    },
+    {
+      "id": "2",
+      "name": "Maruti Suzuki Swift",
+      "type": "Car",
+      "vehicleNumber": "GJ05CD2345",
+      "location": "Adajan, Surat",
+      "seats": 5,
+      "fuel": "Petrol",
+      "pricePerDay": 1200,
+      "image": "https://images.unsplash.com/photo-1590362891991-f776e747a588",
+      "status": "Available",
+      "approvalStatus": "Approved"
+    },
+    {
+      "id": "3",
+      "name": "Toyota Innova Crysta",
+      "type": "Car",
+      "vehicleNumber": "GJ05EF3456",
+      "location": "Vesu, Surat",
+      "seats": 7,
+      "fuel": "Diesel",
+      "pricePerDay": 2500,
+      "image": "https://images.unsplash.com/photo-1563720223185-11003d516935",
+      "status": "Available",
+      "approvalStatus": "Approved"
+    },
+    {
+      "id": "4",
+      "name": "Tata Nexon",
+      "type": "Car",
+      "vehicleNumber": "GJ05GH4567",
+      "location": "Piplod, Surat",
+      "seats": 5,
+      "fuel": "Diesel",
+      "pricePerDay": 1600,
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b",
+      "status": "Available",
+      "approvalStatus": "Approved"
+    },
+    {
+      "id": "5",
+      "name": "Honda Activa 6G",
+      "type": "Bike",
+      "vehicleNumber": "GJ05JK5678",
+      "location": "Varachha, Surat",
+      "seats": 2,
+      "fuel": "Petrol",
+      "pricePerDay": 500,
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39",
+      "status": "Available",
+      "approvalStatus": "Approved"
+    },
+    {
+      "id": "6",
+      "name": "Royal Enfield Classic 350",
+      "type": "Bike",
+      "vehicleNumber": "GJ05LM6789",
+      "location": "City Light, Surat",
+      "seats": 2,
+      "fuel": "Petrol",
+      "pricePerDay": 900,
+      "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc",
+      "status": "Available",
+      "approvalStatus": "Approved"
+    }
+  ],
+  "bookings": [],
+  "contacts": []
+}
